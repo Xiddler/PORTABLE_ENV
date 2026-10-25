@@ -113,7 +113,9 @@ inoremap <leader>d <C-R>=expand("%:p:h")<CR>
 " NORMAL MODE
 nnoremap <leader>d :call Filename()<cr>
 
+" registration mark
 inoremap <leader>g ®
+
 
 
 " Toggle/Open a file explorer to the right 
@@ -274,12 +276,13 @@ map <leader>bg :let &background = ( &background == "dark"? "light" : "dark" )<CR
 nnoremap <leader>0 :colorscheme miramare<CR> 
 " added 2024-08-22
 
+nnoremap <leader>8 :colorscheme warm-burnout-dark<cr>
 nnoremap <leader>7 :colorscheme miramare<cr>
 nnoremap <leader>6 :colorscheme base16-greenscreen<CR> 
 nnoremap <leader>5 :colorscheme iceberg<CR>
 nnoremap <leader>4 :colorscheme evening<CR>
 nnoremap <leader>3 :colorscheme everforest<CR>
-nnoremap <leader>2 :colorscheme snow<CR>
+" nnoremap <leader>2 :colorscheme snow<CR>
 nnoremap <leader>1 :colorscheme Oldlace<CR>
 "}}}
 "{{{ Leader_key for bullet numbering

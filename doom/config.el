@@ -501,6 +501,7 @@
 (map! :n "tb" 'treemacs-bookmark )
 (map! :n ",d" 'delete-other-windows)
 (map! :n ",j" 'delete-other-windows)
+(map! :n ",t" 'org-ctrl-c-ctrl-c) ;; for tick boxes
 
 ;; iambic
 ;; (map! :n ",d" "@dnc - ") ;; or better to use abbrev-defs?

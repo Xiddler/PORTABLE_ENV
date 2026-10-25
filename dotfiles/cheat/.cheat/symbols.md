@@ -94,8 +94,9 @@ _________________________________________
 
 ❯ --> <❯> 10095, Hex 276f, Octal 23557 .vimrc --> mappings.vim <leader>>  PURE PROMPT ARROW
 
-→   ->
+→   -> digraph - > 
 ←   <-
+
 
 »   >>  0xbb    187 RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK
 «   <<
@@ -112,6 +113,7 @@ _________________________________________
 ◀   PL      BLACK LEFT-POINTING TRIANGLE
 ▲   UT      BLACK UP-POINTING TRIANGLE
 ▼   Dt      BLACK DOWN-POINTING TRIANGLE
+
 
 ◁   Tl or lT
 ▷   Tr or rT

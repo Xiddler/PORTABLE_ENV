@@ -74,8 +74,22 @@ see /home/donagh/PORTABLE_ENV/vim/dotvim/pack/colorschemes/start/miramare/
 
 To change the colors of the markdown headings go to the `Pallette` section of 
 ~/PORTABLE_ENV/vim/dotvim/pack/colorschemes/start/miramare/colors/miramare.vim
+
 and make the color changes here. I don't know of another way. Donagh McCarthy 2024-10-03
-Returned here 2026-02-14 
+Returned here 2026-09-28; 2026-02-14 
+2026-09-28 
+I want to change the `code` color to a colour that contrasts a bit better with the white.
+line containing 
+highlight! link markdownCode Yellow
+in Extended File Types --▷ Markdown --▷ builtin --▷ line ~340
+
+Note: in the following few lines the '\`' is not visible because they are hidden in markdown unless the cursor is ON the exact line.
+
+`code`
+``` 
+a piece of code in a code block
+```
+
 
 # H1 Notes
 

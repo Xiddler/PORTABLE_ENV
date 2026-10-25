@@ -6,6 +6,8 @@ Filepath  /home/donagh/PORTABLE_ENV/dotfiles/cheat/.cheat/arch_comps
 # ISA Architecture for Computers
 # =============================================================================================================
 
+See system_info.md for system architecture. This is about ISA.
+
 From [Architectures](https://wiki.gentoo.org/wiki/Handbook:Main_Page)
 
 

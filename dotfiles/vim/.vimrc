@@ -2,6 +2,10 @@
 
 
 " /home/donagh/.vimrc
+"
+" directories
+" /home/donagh/.vim/plugins
+" /home/donagh/.vim/settings
 
 " My .vimrc is split into the following:
 
@@ -215,7 +219,7 @@ set path+=~/REPOS/
 
 "}}}
 " {{{ =============
-"
+" /home/donagh/.vim/plugins
 "}}}
 " {{{ CONFIGS
 "

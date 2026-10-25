@@ -236,8 +236,12 @@ hi markdownH5        guifg=#90aec0 gui=bold ctermfg=109 cterm=bold
 hi markdownH6        guifg=#dc9e92 gui=bold ctermfg=174 cterm=bold
 hi markdownCode      guifg=#b4bc78          ctermfg=143
 hi markdownCodeBlock guifg=#b4bc78          ctermfg=143
-hi markdownLinkText  guifg=#dc9e92 gui=underline ctermfg=174 cterm=underline
-hi markdownUrl       guifg=#90aec0 gui=underline ctermfg=109 cterm=underline
+" hi markdownLinkText  guifg=#dc9e92 gui=underline ctermfg=174 
+" hi markdownUrl       guifg=#90aec0 gui=underline ctermfg=109 
+" hi markdownLinkText  guifg=#dc9e92 gui=underline ctermfg=174 cterm=underline
+" hi markdownUrl       guifg=#90aec0 gui=underline ctermfg=109 cterm=underline
+hi markdownLinkText  guifg=#dc9e92 gui=underline ctermfg=174 
+hi markdownUrl       guifg=#90aec0 gui=underline ctermfg=109 
 hi markdownBold      guifg=#bfbdb6 gui=bold ctermfg=250 cterm=bold
 hi markdownItalic    guifg=#ec9878 gui=italic ctermfg=216 cterm=italic
 hi markdownListMarker guifg=#ffb454         ctermfg=214

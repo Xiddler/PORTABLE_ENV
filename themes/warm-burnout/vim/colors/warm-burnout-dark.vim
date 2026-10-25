@@ -234,13 +234,19 @@ hi markdownH3        guifg=#e6c08a gui=bold ctermfg=180 cterm=bold
 hi markdownH4        guifg=#b4bc78 gui=bold ctermfg=143 cterm=bold
 hi markdownH5        guifg=#90aec0 gui=bold ctermfg=109 cterm=bold
 hi markdownH6        guifg=#dc9e92 gui=bold ctermfg=174 cterm=bold
-hi markdownCode      guifg=#b4bc78          ctermfg=143
-hi markdownCodeBlock guifg=#b4bc78          ctermfg=143
-hi markdownLinkText  guifg=#dc9e92 gui=underline ctermfg=174 cterm=underline
-hi markdownUrl       guifg=#90aec0 gui=underline ctermfg=109 cterm=underline
+" hi markdownCode      guifg=#b4bc78          ctermfg=143
+" hi markdownCodeBlock guifg=#b4bc78          ctermfg=143
+hi markdownCode      guifg=#e09c35          ctermfg=172
+hi markdownCodeBlock guifg=#e09c35          ctermfg=172
+hi markdownLinkText  guifg=#dc9e92 gui=underline ctermfg=174 
+hi markdownUrl       guifg=#90aec0 gui=underline ctermfg=109 
+" hi markdownLinkText  guifg=#dc9e92 gui=underline ctermfg=174 cterm=underline
+" hi markdownUrl       guifg=#90aec0 gui=underline ctermfg=109 cterm=underline
 hi markdownBold      guifg=#bfbdb6 gui=bold ctermfg=250 cterm=bold
 hi markdownItalic    guifg=#ec9878 gui=italic ctermfg=216 cterm=italic
 hi markdownListMarker guifg=#ffb454         ctermfg=214
+
+" code #e09c35
 
 " -- Vim --
 hi vimCommand    guifg=#ff8f40 gui=bold ctermfg=208 cterm=bold

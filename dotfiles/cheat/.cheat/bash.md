@@ -160,4 +160,17 @@ date  --date="yesterday" +"%Y-%m-%d"
 
 find . -newermt $(date +%Y-%m-%d -d '12 day ago') -type f -print
 
+# check if shell is interactive
+
+'''
+
+    -%> if [[ $- == *i* ]]; then
+    echo "Interactive shell"
+    fi
+
+_output_
+Interactive shell
+
+'''
+
 # END

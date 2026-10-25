@@ -337,7 +337,8 @@ call s:HL('markdownUrl', s:palette.blue, s:palette.none, 'underline')
 call s:HL('markdownItalic', s:palette.none, s:palette.none, 'italic')
 call s:HL('markdownBold', s:palette.none, s:palette.none, 'bold')
 call s:HL('markdownItalicDelimiter', s:palette.grey, s:palette.none, 'italic')
-highlight! link markdownCode Green
+" highlight! link markdownCode Green @donagh 2026-09-28_16:50 
+highlight! link markdownCode Blue
 highlight! link markdownCodeBlock Cyan
 highlight! link markdownCodeDelimiter Cyan
 highlight! link markdownBlockquote Grey

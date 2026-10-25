@@ -48,13 +48,14 @@ syntax enable
 " colorscheme miramare
 colorscheme warm-burnout-dark " 2026-05-01 
 
-" NOTE: Now in ~/.vim/pack to keep it from changing — note added 2024-08-24
+" NOTE: miramare now in ~/.vim/pack to keep it from changing — note added 2024-08-24
 " colorscheme base16-atelier-cave
     
 " NOTE: see Leader section for changing colorscheme in $HOME/.vim/settings/mappings/mappings.vim
 " keybindings to change colorscheme
 "
 " nnoremap leader 0 :colorscheme base16-default-dark<CR>
+" nnoremap leader 8 :colorscheme warm-burnout-dark<CR> 
 " nnoremap leader 7 :colorscheme miramare<CR> 
 " nnoremap leader 6 :colorscheme base16-greescreen<CR> 
 " nnoremap leader 5 :colorscheme iceberg<CR>

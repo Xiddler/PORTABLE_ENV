@@ -2402,6 +2402,11 @@ Generic: M-x find-file /ssh:user@remote-host:/some/project
 Specific: M-x find-file /ssh:donagh@192.168.1.86:/home/donagh/PORTABLE_ENV/README.md -- DID NOT WORK
 Needs the -i <id_rsa>
 
+
+To open a file on the Toshiba from LenManjaro (native) emacs:
+C-x C-f
+: /ssh:donagh@192.168.1.86#id=/home/donagh/.ssh/id_ed_Toshiba /home/donagh/test.org
+
 *. Help for [SPC]
 SPC
     SPC find file

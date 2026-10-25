@@ -5,6 +5,9 @@ various commands to get system info
 
 # architecture
 
+-%> uname -m
+x86_64 
+
 -%> uname -a
 Toshiba
 Linux donagh-satellitep50c 6.1.187-2-MANJARO #1 SMP PREEMPT_DYNAMIC Fri Sep  4 16:39:01 UTC 2026 x86_64 GNU/Linux
