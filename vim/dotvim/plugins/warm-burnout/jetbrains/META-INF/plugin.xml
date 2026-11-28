@@ -1,0 +1,35 @@
+<idea-plugin>
+  <id>com.warm-burnout.theme</id>
+  <name>Warm Burnout</name>
+  <version>1.8.0</version>
+  <vendor url="https://github.com/felipefdl">Felipe Lima</vendor>
+  <description><![CDATA[
+    <p>The theme for developers who are already burned out but still have deadlines.</p>
+
+    <p>Mostly warm palette, one cool type accent, contrast-audited to WCAG standards.
+    Full UI theme: editor, sidebar, tabs, toolbar, popups, everything.</p>
+
+    <ul>
+      <li><b>Dark</b>: AAA contrast (7:1+) on every syntax token. For the 3am sessions.</li>
+      <li><b>Light</b>: AA contrast (4.5:1+) on warm sepia cream. For when someone opens the blinds.</li>
+    </ul>
+
+    <p>Bold keywords, italic types, readable comments. The style system adds
+    non-color cues for code structure when the warm palette starts to blur together.</p>
+  ]]></description>
+  <change-notes><![CDATA[
+    <p>1.8.0: Suite gains three platforms (Bat, WezTerm, OpenCode) and a Home Assistant migration to the 2026.5 webawesome stack. VS Code patches an italic bleed from the entity.name catch-all into function and other sub-scopes. JetBrains unchanged from 1.7.0; bumped to track the suite.</p>
+    <p>1.7.0: Codegen rebuild with full language coverage across the editor scheme. Classic non-Islands variants restored alongside the Islands themes. Synced with the rest of the suite (matches the v1.7.0 GitHub release).</p>
+    <p>1.0.2: Dropped classic variants. Islands themes only. Fixed toolbar borders and project gradient.</p>
+    <p>1.0.1: Fix editor color scheme not loading when selecting the UI theme.</p>
+    <p>1.0.0: Initial release.</p>
+  ]]></change-notes>
+  <idea-version since-build="242"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.warm-burnout.dark" path="/Warm Burnout Islands Dark.theme.json"/>
+    <themeProvider id="com.warm-burnout.light" path="/Warm Burnout Islands Light.theme.json"/>
+    <themeProvider id="com.warm-burnout.classic.dark" path="/Warm Burnout Dark.theme.json"/>
+    <themeProvider id="com.warm-burnout.classic.light" path="/Warm Burnout Light.theme.json"/>
+  </extensions>
+</idea-plugin>

@@ -197,6 +197,10 @@ t() { date +"%H:%M" }
 
 utils() { /home/donagh/.scripts/utils.sh }
 
+# scl() { sudo systemctl }
+# sclt() { sudo systemctl status }
+# scls() { sudo systemctl start }
+# scle() { sudo systemctl enable }
 
 #}}}
 #{{{ VIM 

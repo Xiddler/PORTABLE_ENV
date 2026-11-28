@@ -1,0 +1,61 @@
+
+session_name: my-6-daily-tabs
+
+windows:
+
+  - window_name: zsh
+
+    panes:
+
+      - shell_command: 
+
+          - source ~/.zshrc
+
+
+  - window_name: zsh
+
+    panes:
+
+      - shell_command: 
+
+          - source ~/.zshrc
+
+
+
+  - window_name: doom
+
+    panes:
+
+      - shell_command: 
+
+          - source ~/.zshrc # && der # open doom emacs ->% doom run
+
+
+
+  - window_name: journal
+
+    panes:
+
+      - shell_command: 
+
+          - source ~/.zshrc
+
+
+  - window_name: ipython
+
+    panes:
+
+      - shell_command:
+
+          - ipython --TerminalInteractiveShell.editing_mode=vi
+
+
+  - window_name: dict
+
+    panes:
+
+      - shell_command: 
+
+          - /home/donagh/.virtualenvs/dict/bin/python /run/media/donagh/USB128GB/REPOSITORIES/2programming/python/1python_projects/cli_python/main_cli.py
+
+

@@ -219,8 +219,10 @@ export LESS='-R --use-color -Dd+r$Du+b$'
 
 # show italics in vim comments etc.  -- see .vimrc for this
 # https://hobo.house/2017/07/17/using-italics-with-vim-in-your-terminal/
-# export TERM=xterm-256color
-export TERM=xterm-256color-italic
+export TERM=xterm-256color
+#
+# export TERM=xterm-256color-italic
+# export TERM=xterm
 # export TERM=xterm-256color-bold
 # vivid https://github.com/sharkdp/vivid/
 # export LS_COLORS="$(vivid generate molokai)"
@@ -704,7 +706,8 @@ source ~/.config/dirjump/dirjump
 #########################################################
 # initialize pure prompt (for use in WSL etc. - p10k being too complicated)
 # https://github.com/sindresorhus/pure 
-fpath+=(/home/donagh/PORTABLE_ENV/zsh/home_dot_zsh/pure)
+# fpath+=(/home/donagh/PORTABLE_ENV/zsh/home_dot_zsh/pure)
+fpath+=/home/donagh/.zsh/pure
 
 # echo $fpath
 # /usr/local/share/zsh/site-functions /usr/share/zsh/site-functions /usr/share/zsh/functions/Calendar /usr/share/zsh/functions/Chpwd /usr/share/zsh/functions/Completion /usr/share/zsh/functions/Completion/Base /usr/share/zsh/functions/Completion/Linux /usr/share/zsh/functions/Completion/Unix /usr/share/zsh/functions/Completion/X /usr/share/zsh/functions/Completion/Zsh /usr/share/zsh/functions/Exceptions /usr/share/zsh/functions/MIME /usr/share/zsh/functions/Math /usr/share/zsh/functions/Misc /usr/share/zsh/functions/Newuser /usr/share/zsh/functions/Prompts /usr/share/zsh/functions/TCP /usr/share/zsh/functions/VCS_Info /usr/share/zsh/functions/VCS_Info/Backends /usr/share/zsh/functions/Zftp /usr/share/zsh/functions/Zle /home/donagh/PORTABLE_ENV/zsh/home_dot_zsh/pure /home/donagh/PORTABLE_ENV/zsh/home_dot_zsh/pure
@@ -727,7 +730,7 @@ zstyle ':completion:*:' menu select # tab opens cmp menu
 # allows TEXT expansion in the zsh (eg pas = pamac search) 
 # see zim-wiki and cheats --> zsh
 # and https://zsh-abbr.olets.dev/
-source $HOME/PORTABLE_ENV/zsh/zsh-abbr/zsh-abbr.plugin.zsh
+# source $HOME/PORTABLE_ENV/zsh/zsh-abbr/zsh-abbr.plugin.zsh
 
 # see /home/donagh/.config/zsh-abbr/user-abbreviations
 # usage ->% abbr "mqa"="my quick abbreviation"
