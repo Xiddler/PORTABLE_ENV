@@ -47,7 +47,8 @@ yesterday=$(date  --date="yesterday" +"%Y-%m-%d")
 today=$(date +"%Y-%m-%d")
 
 # Folders
-all_org="/home/donagh/Dropbox/org-mode"
+# TEMP — 2026-11-29 — comment out org until I get Dropbox working
+# all_org="/home/donagh/Dropbox/org-mode" 
 personal="/home/donagh/DONAGHS/personal"
 # also on Github
 PORTABLE_ENV="/home/donagh/PORTABLE_ENV"
@@ -61,8 +62,10 @@ PORTABLE_ENV="/home/donagh/PORTABLE_ENV"
 # The Lenovo laptop now has Manjaro as it's OS (after Arch crashed on me)
 
 # MY_ZIM="/home/donagh/samba/anonymous_shared_directory/MY_ZIM/RSYNCED/MY_ZIM"
-MY_ZIM_Computer_folder="/home/donagh/samba/anonymous_shared_directory/ZIM_WIKI_from_LenManj/Computer"
-MY_ZIM_Computer_file="/home/donagh/samba/anonymous_shared_directory/ZIM_WIKI_from_LenManj/Computer.txt"
+
+# TEMP — 2026-11-29 — comment out org until I get Dropbox working
+# MY_ZIM_Computer_folder="/home/donagh/samba/anonymous_shared_directory/ZIM_WIKI_from_LenManj/Computer"
+# MY_ZIM_Computer_file="/home/donagh/samba/anonymous_shared_directory/ZIM_WIKI_from_LenManj/Computer.txt"
 
 
 # Target file i.e. destination
@@ -72,7 +75,9 @@ TARTARGET="/home/donagh/MY_LOCKER/MY_PRECIOUS_DATA-$today.tar.gz"
 # TARTARGET="/home/donagh/MY_LOCKER/MY_PRECIOUS_DATA-2026-07-11.tar.gz"
 
 # tar -czf $TARTARGET $all_org $personal $PORTABLE_ENV $MY_ZIM
-tar -czf $TARTARGET $all_org $personal $PORTABLE_ENV $MY_ZIM_Computer_folder $MY_ZIM_Computer_file
+# TEMP — 2026-11-29 — comment out org until I get Dropbox working
+# tar -czf $TARTARGET $all_org $personal $PORTABLE_ENV $MY_ZIM_Computer_folder $MY_ZIM_Computer_file
+tar -czf $TARTARGET $personal $PORTABLE_ENV  
 
 
 

@@ -79,7 +79,7 @@
 (setq org-agenda-files (list "/home/donagh/Dropbox/org-mode/org/worksearch.org"
                                 "/home/donagh/Dropbox/org-mode/org/org.org"
                                 "/home/donagh/Dropbox/org-mode/org/todos.org"
-                                "/home/donagh/DONAGHS/personal/Financial_Reality/money.org"))
+                                ))
 
 ;; hide emphasis markers in //italic// in org mode. Works!
 (setq org-hide-emphasis-markers t)

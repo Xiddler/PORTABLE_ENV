@@ -166,7 +166,8 @@ alias -g szo='cd $HOME/DONAGHS/ZIM/ORG/'
 # end navigation
 #}}}
 #{{{ doom emacs
-alias -g der="doom run" # doom emacs run; 
+# alias -g der="doom run" # doom emacs run; 
+alias -g der="emacs" # doom emacs run; 
 # alias -g drr="doom run"
 alias -g sos="vim ~/DONAGHS/personal/SOS/Structure/structure7_2025_3_1.md"
 

@@ -264,8 +264,11 @@ set path+=~/REPOS/
 " <leader>co config
 " <leader>ma mappings
 " <leader>fu functions
+" italics
+" :highlight Comment cterm=italic
 
 " }}}
 " {{{ =============
 "
 "}}}
+
