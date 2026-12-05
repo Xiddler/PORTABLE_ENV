@@ -1,0 +1,56 @@
+session_name: my-7-daily-tabs
+windows:
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":186,"h":44,"x":0,"y":0,"a":true,"i":1,"I":"%8"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - pane
+  start_directory: /home/donagh/PORTABLE_ENV/dotfiles/tmux/tmuxp_multiplexer/dot_tmuxp
+  window_name: zsh
+- layout: '{"V":2,"L":{"t":"p","w":186,"h":44,"x":0,"y":0,"a":true,"i":1,"I":"%9"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/donagh/PORTABLE_ENV/dotfiles/tmux/tmuxp_multiplexer/dot_tmuxp
+  window_name: zsh
+- layout: '{"V":2,"L":{"t":"p","w":186,"h":44,"x":0,"y":0,"a":true,"i":1,"I":"%10"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/donagh/PORTABLE_ENV/dotfiles/tmux/tmuxp_multiplexer/dot_tmuxp
+  window_name: doom
+- layout: '{"V":2,"L":{"t":"p","w":186,"h":44,"x":0,"y":0,"a":true,"i":1,"I":"%11"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/donagh/PORTABLE_ENV/dotfiles/tmux/tmuxp_multiplexer/dot_tmuxp
+  window_name: journal
+- layout: '{"V":2,"L":{"t":"p","w":186,"h":44,"x":0,"y":0,"a":true,"i":1,"I":"%12"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - pane
+  start_directory: /home/donagh/PORTABLE_ENV/dotfiles/tmux/tmuxp_multiplexer/dot_tmuxp
+  window_name: ipython
+- layout: '{"V":2,"L":{"t":"p","w":186,"h":44,"x":0,"y":0,"a":true,"i":1,"I":"%13"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: mega-cmd
+  start_directory: /home/donagh/PORTABLE_ENV/dotfiles/tmux/tmuxp_multiplexer/dot_tmuxp
+  window_name: mega-cmd
+- layout: '{"V":2,"L":{"t":"p","w":186,"h":44,"x":0,"y":0,"a":true,"i":1,"I":"%14"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - pane
+  start_directory: /home/donagh/PORTABLE_ENV/dotfiles/tmux/tmuxp_multiplexer/dot_tmuxp
+  window_name: dict

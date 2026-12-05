@@ -4,6 +4,12 @@ ref zim-wiki --▷ LINUX:1Linux Live USB:01installed apps:tmuxp
 
 # Notes
 
+2026-12-05 
+Added a new tab for mega-cmd to allow syncing of my 'private' .org files with Mega Cloud drive AND have instant access to the REAL .org files on the Toshiba laptop at
+~/all_org/*.org
+
+
+OLD
 mydaily6tabsessions.yaml is the hand-written yaml config file
 Note: I updated this to include source .zshrc because I was not entering the zsh/pure prompt environment that I like
 

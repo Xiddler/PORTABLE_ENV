@@ -1,5 +1,8 @@
 #!/usr/sbin/env bash 
 
+# UPDATE 2026-12-05 
+# Now using mega-cmd for syncing files between ~/all_org and Mega Cloud 000_MY_ORG_FILES
+
 # UPDATE 2025-08-26
 # edited to reflect moving MY_ZIM from Win11 to Lenovo Chromebook running Arch -- nickneamed LenArch
 # NOTE: MY_ZIM is copied from LenArch to /home/donagh/samba/anonymous_shared_directory/MY_ZIM/MY_ZIM daily using a cronjob on LenArch and samba_share
@@ -14,12 +17,12 @@
 #############################################
 # IMPORTANT SOURCE FOLDERS ON THE TOSHIBA LAPTOP BACKED UP BY THIS script
 #############################################
-# org-mode from Dropbox
+# org-mode org files on Toshiba ~/all_org now (2026-12-05) and synced to the Mega Cloud drive using the mega-cmd tab on the Toshiba laptop
 # PORTABLE_ENV
 # personal/
 #
 # Located on the LenArch
-# MY_ZIM 
+# ZIM_WIKI
 #
 #############################################
 # DESTINATION FOLDER/FILE
@@ -48,7 +51,7 @@ today=$(date +"%Y-%m-%d")
 
 # Folders
 # TEMP — 2026-11-29 — comment out org until I get Dropbox working
-# all_org="/home/donagh/Dropbox/org-mode" 
+all_org="/home/donagh/all_org"
 personal="/home/donagh/DONAGHS/personal"
 # also on Github
 PORTABLE_ENV="/home/donagh/PORTABLE_ENV"
@@ -74,10 +77,10 @@ TARTARGET="/home/donagh/MY_LOCKER/MY_PRECIOUS_DATA-$today.tar.gz"
 # Manual — for fixing when errors spotted
 # TARTARGET="/home/donagh/MY_LOCKER/MY_PRECIOUS_DATA-2026-07-11.tar.gz"
 
-# tar -czf $TARTARGET $all_org $personal $PORTABLE_ENV $MY_ZIM
+tar -czf $TARTARGET $all_org $personal $PORTABLE_ENV 
 # TEMP — 2026-11-29 — comment out org until I get Dropbox working
 # tar -czf $TARTARGET $all_org $personal $PORTABLE_ENV $MY_ZIM_Computer_folder $MY_ZIM_Computer_file
-tar -czf $TARTARGET $personal $PORTABLE_ENV  
+# tar -czf $TARTARGET $personal $PORTABLE_ENV  
 
 
 

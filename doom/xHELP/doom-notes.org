@@ -213,6 +213,13 @@ at point end of previous line, C-c RET
 Try it:
 |Name|Phone|Age|
 
+** project_add_new
+2026-12-04
+
+
+In treemacs
+C-c C-p a add project to treemacs M-x treemacs-add-project-to-workspace
+
 ** shells & REPL
 
 Can open these using M-x <command> eg M-x eshell or M-x ielm
